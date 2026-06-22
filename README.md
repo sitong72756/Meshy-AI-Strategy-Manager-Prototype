@@ -11,8 +11,8 @@ Local-only React prototype for configuring, searching, and approving marketing s
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/sitong72756/Meshy-AI-Strategy-Manager-Prototype.git
+cd Meshy-AI-Strategy-Manager-Prototype
 
 npm install
 npm run dev
